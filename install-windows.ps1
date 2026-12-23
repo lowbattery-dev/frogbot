@@ -1,7 +1,7 @@
 # Frog Bot installer for Windows (if you prefer a command to the download button).
-#   irm https://sayeemkabir.github.io/frogbot/install-windows.ps1 | iex
+#   irm https://lowbattery-dev.github.io/frogbot/install-windows.ps1 | iex
 $ErrorActionPreference = 'Stop'
-$url = 'https://github.com/sayeemkabir/frogbot/releases/latest/download/FrogBot-Setup-Windows.exe'
+$url = 'https://github.com/lowbattery-dev/frogbot/releases/latest/download/FrogBot-Setup-Windows.exe'
 $setup = Join-Path $env:TEMP 'FrogBot-Setup-Windows.exe'
 Write-Host ''
 Write-Host '  Downloading Frog Bot for Windows…'

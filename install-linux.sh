@@ -1,9 +1,9 @@
 #!/bin/bash
 # Frog Bot installer for Linux (64-bit Intel/AMD).
-#   curl -fsSL https://sayeemkabir.github.io/frogbot/install-linux.sh | bash
+#   curl -fsSL https://lowbattery-dev.github.io/frogbot/install-linux.sh | bash
 set -euo pipefail
 
-REPO="sayeemkabir/frogbot"
+REPO="lowbattery-dev/frogbot"
 if [ "$(uname -m)" != "x86_64" ]; then
   echo "Sorry, Frog Bot for Linux is only built for 64-bit Intel/AMD (x86_64) right now."
   exit 1

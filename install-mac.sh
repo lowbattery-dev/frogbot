@@ -1,9 +1,9 @@
 #!/bin/bash
 # Frog Bot installer for macOS.
-#   curl -fsSL https://sayeemkabir.github.io/frogbot/install-mac.sh | bash
+#   curl -fsSL https://lowbattery-dev.github.io/frogbot/install-mac.sh | bash
 set -euo pipefail
 
-REPO="sayeemkabir/frogbot"
+REPO="lowbattery-dev/frogbot"
 if [ "$(uname -m)" = "arm64" ]; then ARCH="arm64"; KIND="Apple Silicon"; else ARCH="x64"; KIND="Intel"; fi
 URL="https://github.com/$REPO/releases/latest/download/FrogBot-Mac-$ARCH.zip"
 APP="/Applications/Frog Bot.app"
